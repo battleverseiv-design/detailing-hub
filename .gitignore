@@ -39,3 +39,6 @@ all-code.txt
 # Uploads
 /uploads/*
 !/uploads/.gitkeep
+
+# secrets
+.env
